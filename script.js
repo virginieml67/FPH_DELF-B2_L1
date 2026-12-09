@@ -1,3 +1,4 @@
+
 /* ======================= RÉGLAGES (à modifier par le professeur) ======================= */
 const CONFIG = {
   MODE: "prof",            // "eleve" = version verrouillée · "prof" = version libre
